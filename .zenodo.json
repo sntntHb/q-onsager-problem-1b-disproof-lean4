@@ -1,0 +1,28 @@
+{
+  "title": "FORM-21149: Complete Formal Disproof of Problem 1-b (arXiv:1512.02975)",
+  "description": "This directory contains a complete, self-contained, first-principles disproof in pure Lean 4 (v4.36.0, Init-only) of Problem 1-b from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1211.6304",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1512.02975",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
